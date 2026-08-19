@@ -1,0 +1,12 @@
+{
+  "name": "holi-warriors-v20",
+  "version": "20.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "latest"
+  }
+}
